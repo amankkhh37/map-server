@@ -1,0 +1,5 @@
+python-dotenv
+autogen-agentchat
+autogen-ext[openai,azure]
+asyncio
+mcp
